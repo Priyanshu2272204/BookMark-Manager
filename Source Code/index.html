@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bookmarks</title>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/Source Code/CSS/style.css">
+</head>
+
+<body>
+    <div class="app">
+        <main>
+            <h1>All bookmarks</h1>
+            <div class="top">
+                <input type="search" placeholder="Search bookmarks" aria-label="Search bookmarks">
+                <details>
+                    <summary>Add bookmark</summary>
+                    <form>
+                        <input type="text" name="title" placeholder="Title" aria-label="Title" required>
+                        <input type="url" name="url" placeholder="https://example.com" aria-label="Link" required>
+                        <button type="submit">Save bookmark</button>
+                    </form>
+                </details>
+            </div>
+
+            <ul></ul>
+            <p id="empty" hidden></p>
+        </main>
+    </div>
+    <script src="/Source Code/script.js"></script>
+</body>
+
+</html>
